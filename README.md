@@ -35,13 +35,13 @@ A Service Catalog item that gives employees one place to request laptops and acc
 
 | Item | Details |
 |---|---|
-| Project | 06: Hardware Request Service Catalog |
+| Project | Hardware Request Service Catalog |
 | Category | Catalog |
 | Level | Foundation |
 | Platform | ServiceNow Personal Developer Instance (PDI) |
-| Author | YOUR NAME |
-| ServiceNow release | YOUR RELEASE |
-| Repository | `servicenow-project-06-hardware-service-catalog` |
+| Author | BOMMANA LOKESH KUMAR |
+| ServiceNow release | BRAZIL |
+| Repository | `servicenow-project-hardware-service-catalog` |
 
 ## Business problem
 
